@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Josée Beauty à Divo, quartier Grémian : perruques, coiffure, make-up, soins visage, manucure, pédicure, locks et faux cils.">
+  <title>Josée Beauty | Révélez votre beauté</title>
+  <style>
+    :root{--ink:#211b19;--brown:#755344;--rose:#ead7ca;--cream:#fffaf6;--gold:#c6a17b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;background:#fffaf6eF;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #eaded5}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px}
+    .brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:bold;letter-spacing:1.4px}.brand span{color:var(--brown)}
+    nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem}
+    .btn{display:inline-block;background:var(--ink);color:white;padding:13px 20px;border-radius:30px;font-weight:bold;transition:.2s}
+    .btn:hover{background:var(--brown);transform:translateY(-1px)}.btn.light{background:white;color:var(--ink)}
+    .hero{min-height:590px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:60px 0}
+    .hero-copy .eyebrow{color:var(--brown);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:.8rem}
+    h1{font-family:Georgia,serif;font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;margin:15px 0}
+    h1 em{color:var(--brown);font-weight:normal} .hero p{font-size:1.1rem;max-width:480px}
+    .hero-img{height:500px;border-radius:48% 48% 18px 18px;background:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=85') center/cover;box-shadow:20px 20px 0 var(--rose)}
+    section{padding:75px 0} .section-head{text-align:center;margin-bottom:35px}
+    .section-head small{color:var(--brown);letter-spacing:2px;text-transform:uppercase;font-weight:bold}
+    h2{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);margin:8px 0}
+    .intro{max-width:650px;margin:auto;color:#685b54}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:white;border:1px solid #efe3da;border-radius:18px;padding:26px;box-shadow:0 8px 24px #3b21100a}
+    .service .num{font-family:Georgia,serif;color:var(--gold);font-size:1.5rem}
+    .service h3{font-family:Georgia,serif;font-size:1.25rem;margin:8px 0}
+    .service p{color:#6e625b;margin:0}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery img{width:100%;height:310px;object-fit:cover;border-radius:16px}
+    .about{background:#f2e6dd}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+    .about-photo{height:410px;border-radius:20px;background:url('https://images.unsplash.com/photo-1560869713-7d0d7b2b2a4d?auto=format&fit=crop&w=1000&q=85') center/cover}
+    .contact{background:var(--ink);color:white;text-align:center}.contact p{color:#dfd1c8}
+    .contact .location{font-size:1.1rem;margin:20px 0}
+    footer{background:#171311;color:#d5c6bc;padding:22px;text-align:center;font-size:.85rem}
+    .wa-float{position:fixed;right:20px;bottom:20px;background:#168a54;color:white;border-radius:40px;padding:14px 20px;box-shadow:0 5px 20px #0003;z-index:10;font-weight:bold}
+    @media(max-width:800px){nav ul{display:none}.hero{grid-template-columns:1fr;padding:40px 0}.hero-img{height:360px;order:-1}.services{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:230px}.about-grid{grid-template-columns:1fr}.about-photo{height:300px}}
+    @media(max-width:500px){.services,.gallery{grid-template-columns:1fr}.gallery img{height:300px}.hero-img{height:330px}.btn{padding:12px 16px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">JOSÉE <span>BEAUTY</span></a>
+  <ul><li><a href="#services">Prestations</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#reservation">Réservation</a></li><li><a href="#salon">Le salon</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a class="btn" href="#reservation">Rendez-vous</a>
+</nav></div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div class="hero-copy"><div class="eyebrow">Beauty • Hair • Care</div>
+    <h1>Révélez votre beauté,<br><em>sublimez votre élégance.</em></h1>
+    <p>Bienvenue chez Josée Beauty, votre espace beauté à Divo. Un moment pour vous, des prestations pour vous mettre en valeur.</p>
+    <a class="btn" href="https://wa.me/2250707529296?text=Bonjour%20Jos%C3%A9e%20Beauty%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+  </div><div class="hero-img" role="img" aria-label="Portrait beauté"></div>
+</section>
+<section id="services"><div class="wrap">
+  <div class="section-head"><small>Nos savoir-faire</small><h2>Nos prestations</h2><p class="intro">Des services beauté pensés pour révéler votre style et vous faire sentir magnifique.</p></div>
+  <div class="services">
+    <article class="service"><div class="num">01</div><h3>Vente & pose de perruques</h3><p>Des looks personnalisés et une mise en beauté soignée.</p></article>
+    <article class="service"><div class="num">02</div><h3>Make-up</h3><p>Maquillage pour vos occasions, événements et moments précieux.</p></article>
+    <article class="service"><div class="num">03</div><h3>Pédicure & manucure</h3><p>Des soins pour des mains et pieds élégants.</p></article>
+    <article class="service"><div class="num">04</div><h3>Soins du visage</h3><p>Un moment de douceur et de soin pour votre peau.</p></article>
+    <article class="service"><div class="num">05</div><h3>Tresses & locks</h3><p>Styles, tresses et locks selon vos envies.</p></article>
+    <article class="service"><div class="num">06</div><h3>Pose de faux cils</h3><p>Un regard sublimé avec une finition délicate.</p></article>
+    <article class="service"><div class="num">07</div><h3>Jonglerie beauté</h3><p>Une prestation à préciser selon vos services et spécialités.</p></article>
+    <article class="service"><div class="num">08</div><h3>Vente de mèches</h3><p>Découvrez nos mèches et accessoires capillaires.</p></article>
+  </div>
+</div></section>
+<section id="galerie" class="about"><div class="wrap">
+  <div class="section-head"><small>Inspiration</small><h2>Nos inspirations beauté</h2><p class="intro">Quelques idées de styles. Remplacez ces images par vos propres réalisations pour personnaliser la galerie.</p></div>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f7f4d4e4?auto=format&fit=crop&w=800&q=85" alt="Style coiffure">
+    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=85" alt="Maquillage">
+    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85" alt="Beauté et coiffure">
+  </div>
+</div></section>
+<section id="salon"><div class="wrap about-grid">
+  <div class="about-photo" role="img" aria-label="Ambiance beauté"></div>
+  <div><div class="eyebrow">Votre espace beauté</div><h2>Bienvenue chez Josée Beauty</h2>
+    <p>Une adresse dédiée à votre beauté, à votre style et à votre bien-être. Nous vous accueillons à Divo, dans le quartier Grémian.</p>
+    <p>Contactez-nous pour découvrir nos prestations, connaître nos tarifs et réserver votre moment beauté.</p>
+    <a class="btn" href="https://wa.me/2250707529296?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20Jos%C3%A9e%20Beauty." target="_blank" rel="noopener">Nous contacter</a>
+  </div>
+</div></section>
+
+<section id="reservation" style="background:#fffaf6;padding:75px 0">
+  <div class="wrap">
+    <div class="section-head">
+      <small>Réservation</small><h2>Réservez votre moment beauté</h2>
+      <p class="intro">Choisissez votre prestation, la date et l'heure souhaitées. Votre demande sera enregistrée et transmise au salon via WhatsApp.</p>
+    </div>
+    <div style="max-width:680px;margin:auto;background:white;padding:clamp(20px,4vw,38px);border:1px solid #efe3da;border-radius:24px;box-shadow:0 10px 30px #3b21100a">
+      <form id="bookingForm" style="display:grid;gap:16px">
+        <label style="font-weight:bold">Votre nom<input id="bname" required placeholder="Nom et prénom" style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit"></label>
+        <label style="font-weight:bold">Votre numéro de téléphone<input id="bphone" required type="tel" placeholder="07 xx xx xx xx" style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit"></label>
+        <label style="font-weight:bold">Prestation souhaitée<select id="bservice" required style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit;background:white">
+          <option value="">-- Choisissez une prestation --</option>
+          <option>Vente et pose de perruques</option><option>Make-up</option><option>Pédicure</option><option>Manucure</option><option>Soins du visage</option><option>Tresses</option><option>Locks</option><option>Pose de faux cils</option><option>Jonglerie</option><option>Vente de mèches</option><option>Autre prestation</option>
+        </select></label>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <label style="font-weight:bold">Date souhaitée<input id="bdate" required type="date" style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit"></label>
+          <label style="font-weight:bold">Heure souhaitée<select id="btime" required style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit;background:white">
+            <option value="">Choisir</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
+          </select></label>
+        </div>
+        <label style="font-weight:bold">Précisions (facultatif)<textarea id="bnotes" rows="3" placeholder="Style souhaité, détails, etc." style="display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #ddcfc5;border-radius:12px;font:inherit"></textarea></label>
+        <button type="submit" class="btn" style="border:0;cursor:pointer;font:inherit;font-weight:bold">Envoyer ma demande</button>
+        <p style="font-size:.86rem;color:#75655c;margin:0">Votre demande sera soumise à confirmation du salon. Le créneau n'est pas réservé tant que Josée Beauty ne vous a pas confirmé.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<script>
+  (function(){
+    const SUPABASE_URL = 'https://qouvrwmaqolgkshqsaow.supabase.co';
+    const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_CkKmrvkgV0hfwnfU4VmNlg_QjhYRnTo';
+    const dateInput=document.getElementById('bdate');
+    const today=new Date();
+    const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    dateInput.min=localToday;
+    const form=document.getElementById('bookingForm');
+    const submit=form.querySelector('button[type="submit"]');
+    const notice=document.createElement('p');
+    notice.setAttribute('role','status');notice.style.cssText='margin:0;font-weight:bold';form.appendChild(notice);
+    form.addEventListener('submit',async function(e){
+      e.preventDefault();
+      const name=document.getElementById('bname').value.trim();
+      const phone=document.getElementById('bphone').value.trim();
+      const service=document.getElementById('bservice').value;
+      const date=document.getElementById('bdate').value;
+      const time=document.getElementById('btime').value;
+      const notes=document.getElementById('bnotes').value.trim();
+      submit.disabled=true;submit.textContent='Envoi en cours…';notice.textContent='';notice.style.color='#755344';
+      try{
+        const res=await fetch(SUPABASE_URL+'/rest/v1/reservations',{
+          method:'POST',headers:{'Content-Type':'application/json','apikey':SUPABASE_PUBLISHABLE_KEY,'Authorization':'Bearer '+SUPABASE_PUBLISHABLE_KEY,'Prefer':'return=minimal'},
+          body:JSON.stringify({customer_name:name,customer_phone:phone,service:service,appointment_date:date,appointment_time:time,notes:notes||null,status:'pending'})
+        });
+        if(!res.ok){let err='';try{err=await res.text()}catch(_){};throw new Error(err||'Erreur d’enregistrement');}
+        notice.textContent='Demande enregistrée ! WhatsApp va s’ouvrir pour envoyer également votre demande au salon.';notice.style.color='#167a4a';
+        const message='Bonjour Josée Beauty ! Je viens de soumettre une demande de rendez-vous sur le site.%0A%0A'+
+          'Nom : '+encodeURIComponent(name)+'%0A'+
+          'Téléphone : '+encodeURIComponent(phone)+'%0A'+
+          'Prestation : '+encodeURIComponent(service)+'%0A'+
+          'Date : '+encodeURIComponent(date)+'%0A'+
+          'Heure : '+encodeURIComponent(time)+'%0A'+
+          'Précisions : '+encodeURIComponent(notes||'Aucune')+'%0A%0AMerci de me confirmer la disponibilité.';
+        window.open('https://wa.me/2250707529296?text='+message,'_blank');form.reset();dateInput.min=localToday;
+      }catch(err){notice.textContent='La demande n’a pas pu être enregistrée. Vérifiez votre connexion ou contactez le salon sur WhatsApp. ('+err.message+')';notice.style.color='#a33327';}
+      finally{submit.disabled=false;submit.textContent='Envoyer ma demande';}
+    });
+  })();
+</script>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-head"><small>On vous attend</small><h2>Prête à vous faire belle ?</h2><p class="intro">Écrivez-nous directement sur WhatsApp pour prendre rendez-vous ou obtenir nos informations.</p></div>
+  <div class="location">📍 Divo, quartier Grémian<br>📞 07 07 52 92 96</div>
+  <a class="btn light" href="https://wa.me/2250707529296?text=Bonjour%20Jos%C3%A9e%20Beauty%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener">Prendre rendez-vous sur WhatsApp</a>
+</div></section>
+</main>
+<footer>© 2026 Josée Beauty — Divo, quartier Grémian. Tous droits réservés. | <a href='admin.html' style='text-decoration:underline'>Administration (démo)</a></footer>
+<a class="wa-float" href="https://wa.me/2250707529296?text=Bonjour%20Jos%C3%A9e%20Beauty%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener">WhatsApp</a>
+</body></html>
